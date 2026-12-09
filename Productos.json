@@ -1,0 +1,25 @@
+{
+  "tienda": "Tienda de Barrio",
+  "productos": [
+    { "codigo": "P001", "nombre": "Leche", "categoria": "Lácteos", "marca": "Vita", "cantidad": 3, "precio": 1.00, "unidad": "funda 1L", "stock_minimo": 5, "fecha_vencimiento": "2027-01-15" },
+    { "codigo": "P002", "nombre": "Queso fresco", "categoria": "Lácteos", "marca": "El Ordeño", "cantidad": 8, "precio": 2.50, "unidad": "500g", "stock_minimo": 3, "fecha_vencimiento": "2027-01-05" },
+    { "codigo": "P003", "nombre": "Yogurt", "categoria": "Lácteos", "marca": "Tony", "cantidad": 12, "precio": 1.75, "unidad": "botella 1L", "stock_minimo": 4, "fecha_vencimiento": "2027-01-20" },
+    { "codigo": "P004", "nombre": "Mantequilla", "categoria": "Lácteos", "marca": "Reina", "cantidad": 6, "precio": 1.20, "unidad": "250g", "stock_minimo": 2, "fecha_vencimiento": "2027-03-10" },
+    { "codigo": "P005", "nombre": "Jugo de naranja", "categoria": "Bebidas", "marca": "Del Valle", "cantidad": 10, "precio": 0.80, "unidad": "caja 250ml", "stock_minimo": 5, "fecha_vencimiento": "2027-04-12" },
+    { "codigo": "P006", "nombre": "Gaseosa", "categoria": "Bebidas", "marca": "Coca-Cola", "cantidad": 24, "precio": 1.50, "unidad": "botella 1.35L", "stock_minimo": 10, "fecha_vencimiento": "2027-06-30" },
+    { "codigo": "P007", "nombre": "Agua", "categoria": "Bebidas", "marca": "Tesalia", "cantidad": 30, "precio": 0.50, "unidad": "botella 500ml", "stock_minimo": 12, "fecha_vencimiento": null },
+    { "codigo": "P008", "nombre": "Pony Malta", "categoria": "Bebidas", "marca": "Pony Malta", "cantidad": 15, "precio": 0.90, "unidad": "botella 300ml", "stock_minimo": 6, "fecha_vencimiento": "2027-05-18" },
+    { "codigo": "P009", "nombre": "Salchicha", "categoria": "Embutidos", "marca": "Plumrose", "cantidad": 7, "precio": 2.80, "unidad": "paquete 400g", "stock_minimo": 3, "fecha_vencimiento": "2027-01-25" },
+    { "codigo": "P010", "nombre": "Jamón", "categoria": "Embutidos", "marca": "Plumrose", "cantidad": 5, "precio": 3.20, "unidad": "paquete 250g", "stock_minimo": 2, "fecha_vencimiento": "2027-01-18" },
+    { "codigo": "P011", "nombre": "Mortadela", "categoria": "Embutidos", "marca": "Plumrose", "cantidad": 9, "precio": 2.10, "unidad": "paquete 300g", "stock_minimo": 3, "fecha_vencimiento": "2027-02-02" },
+    { "codigo": "P012", "nombre": "Arroz", "categoria": "Granos y abarrotes", "marca": "Gustadina", "cantidad": 40, "precio": 1.10, "unidad": "funda 1kg", "stock_minimo": 15, "fecha_vencimiento": "2027-09-01" },
+    { "codigo": "P013", "nombre": "Azúcar", "categoria": "Granos y abarrotes", "marca": "San Carlos", "cantidad": 35, "precio": 1.00, "unidad": "funda 1kg", "stock_minimo": 12, "fecha_vencimiento": null },
+    { "codigo": "P014", "nombre": "Aceite", "categoria": "Granos y abarrotes", "marca": "La Favorita", "cantidad": 14, "precio": 2.60, "unidad": "botella 1L", "stock_minimo": 5, "fecha_vencimiento": "2027-08-20" },
+    { "codigo": "P015", "nombre": "Fideo", "categoria": "Granos y abarrotes", "marca": "Oriental", "cantidad": 20, "precio": 0.85, "unidad": "funda 400g", "stock_minimo": 8, "fecha_vencimiento": "2027-07-14" },
+    { "codigo": "P016", "nombre": "Huevos", "categoria": "Granos y abarrotes", "marca": "Granja local", "cantidad": 18, "precio": 0.20, "unidad": "unidad", "stock_minimo": 30, "fecha_vencimiento": "2026-12-28" },
+    { "codigo": "P017", "nombre": "Pan", "categoria": "Panadería", "marca": "Panadería del barrio", "cantidad": 50, "precio": 0.15, "unidad": "unidad", "stock_minimo": 20, "fecha_vencimiento": "2026-12-11" },
+    { "codigo": "P018", "nombre": "Papas fritas", "categoria": "Snacks", "marca": "Ruffles", "cantidad": 16, "precio": 0.60, "unidad": "funda 35g", "stock_minimo": 8, "fecha_vencimiento": "2027-03-22" },
+    { "codigo": "P019", "nombre": "Galletas", "categoria": "Snacks", "marca": "Ricas", "cantidad": 22, "precio": 0.40, "unidad": "paquete", "stock_minimo": 10, "fecha_vencimiento": "2027-05-05" },
+    { "codigo": "P020", "nombre": "Papel higiénico", "categoria": "Aseo", "marca": "Familia", "cantidad": 11, "precio": 0.95, "unidad": "rollo", "stock_minimo": 6, "fecha_vencimiento": null }
+  ]
+}
