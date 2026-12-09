@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="bamo.AppTest" time="0.049" tests="1" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="bamo.AppTest" time="0.04" tests="1" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="27"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
-    <property name="java.class.path" value="C:\Progr\JAVA02\Negocio\target\test-classes;C:\Progr\JAVA02\Negocio\target\classes;C:\Users\LAB307P1\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.0\junit-jupiter-api-5.11.0.jar;C:\Users\LAB307P1\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\LAB307P1\.m2\repository\org\junit\platform\junit-platform-commons\1.11.0\junit-platform-commons-1.11.0.jar;C:\Users\LAB307P1\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\LAB307P1\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.0\junit-jupiter-params-5.11.0.jar;"/>
+    <property name="java.class.path" value="C:\Progr\JAVA02\TiendaBarrio\target\test-classes;C:\Progr\JAVA02\TiendaBarrio\target\classes;C:\Users\LAB307P1\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.0\junit-jupiter-api-5.11.0.jar;C:\Users\LAB307P1\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\LAB307P1\.m2\repository\org\junit\platform\junit-platform-commons\1.11.0\junit-platform-commons-1.11.0.jar;C:\Users\LAB307P1\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\LAB307P1\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.0\junit-jupiter-params-5.11.0.jar;"/>
     <property name="java.vm.vendor" value="Oracle Corporation"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
@@ -15,9 +15,9 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="EC"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-27.0.1.1\bin"/>
-    <property name="sun.java.command" value="C:\Users\LAB307P1\AppData\Local\Temp\surefire7128532724090015568\surefirebooter-20261209085933419_3.jar C:\Users\LAB307P1\AppData\Local\Temp\surefire7128532724090015568 2026-12-09T08-59-32_603-jvmRun1 surefire-20261209085933419_1tmp surefire_0-20261209085933419_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\LAB307P1\AppData\Local\Temp\surefire6571508576007006475\surefirebooter-20261209091655734_3.jar C:\Users\LAB307P1\AppData\Local\Temp\surefire6571508576007006475 2026-12-09T09-16-55_604-jvmRun1 surefire-20261209091655734_1tmp surefire_0-20261209091655734_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="surefire.test.class.path" value="C:\Progr\JAVA02\Negocio\target\test-classes;C:\Progr\JAVA02\Negocio\target\classes;C:\Users\LAB307P1\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.0\junit-jupiter-api-5.11.0.jar;C:\Users\LAB307P1\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\LAB307P1\.m2\repository\org\junit\platform\junit-platform-commons\1.11.0\junit-platform-commons-1.11.0.jar;C:\Users\LAB307P1\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\LAB307P1\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.0\junit-jupiter-params-5.11.0.jar;"/>
+    <property name="surefire.test.class.path" value="C:\Progr\JAVA02\TiendaBarrio\target\test-classes;C:\Progr\JAVA02\TiendaBarrio\target\classes;C:\Users\LAB307P1\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.0\junit-jupiter-api-5.11.0.jar;C:\Users\LAB307P1\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\LAB307P1\.m2\repository\org\junit\platform\junit-platform-commons\1.11.0\junit-platform-commons-1.11.0.jar;C:\Users\LAB307P1\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\LAB307P1\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.0\junit-jupiter-params-5.11.0.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\LAB307P1"/>
     <property name="user.language" value="es"/>
@@ -25,12 +25,12 @@
     <property name="java.version.date" value="2026-11-17"/>
     <property name="java.home" value="C:\Program Files\Java\jdk-27.0.1.1"/>
     <property name="file.separator" value="\"/>
-    <property name="basedir" value="C:\Progr\JAVA02\Negocio"/>
+    <property name="basedir" value="C:\Progr\JAVA02\TiendaBarrio"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\LAB307P1\AppData\Local\Temp\surefire7128532724090015568\surefirebooter-20261209085933419_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\LAB307P1\AppData\Local\Temp\surefire6571508576007006475\surefirebooter-20261209091655734_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="27.0.1.1+4-22"/>
@@ -45,7 +45,7 @@
     <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
     <property name="java.io.tmpdir" value="C:\Users\LAB307P1\AppData\Local\Temp\"/>
     <property name="java.version" value="27.0.1.1"/>
-    <property name="user.dir" value="C:\Progr\JAVA02\Negocio"/>
+    <property name="user.dir" value="C:\Progr\JAVA02\TiendaBarrio"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
@@ -59,5 +59,5 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="71.0"/>
   </properties>
-  <testcase name="shouldAnswerWithTrue" classname="bamo.AppTest" time="0.028"/>
+  <testcase name="shouldAnswerWithTrue" classname="bamo.AppTest" time="0.021"/>
 </testsuite>
