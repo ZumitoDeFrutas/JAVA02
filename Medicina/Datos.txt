@@ -1,0 +1,4 @@
+P23; Paracetamol Forte; BAYER; 20; 5.00
+P26; Ibuprofeno; Corporación Genpharma; 34;0 4.50
+P35; Amoxicilina; Laboratorios Bagó del Ecuador; 18; 7.50
+P26; Omeprazol; Grufarquimicasa; 11; 3.46
