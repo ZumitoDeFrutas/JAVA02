@@ -4,16 +4,12 @@ public class Medicina
   private String codigo;
   private String nombre;
   private String laboratorio;
-  private String cantidad;
-  private String precio;
 
   //Método constructor
-  public Medicina (String codigo, String nombre, String laboratorio, String cantidad, String precio){
+  public Medicina (String codigo, String nombre, String laboratorio){
     this.codigo = codigo;
     this.nombre = nombre;
     this.laboratorio = laboratorio;
-    this.cantidad = cantidad;
-    this.precio = precio;
   }
 
   //Metodos para acceder a los atributos
@@ -27,13 +23,5 @@ public class Medicina
 
   public String getLaboratorio(){
     return this.laboratorio;
-  }
-
-  public String getCantidad(){
-    return this.cantidad;
-  }
-
-  public String getPrecio(){
-    return this.precio;
   }
 }
