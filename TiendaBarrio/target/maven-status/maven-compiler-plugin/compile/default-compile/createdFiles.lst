@@ -1,2 +1,5 @@
-bamo/App.class
+bamo/Producto.class
+bamo/Lector.class
+bamo/Validador.class
 bamo/Tienda.class
+bamo/Salida.class
