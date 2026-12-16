@@ -1,0 +1,11 @@
+bamo\App.class
+bamo\presentacion\MedicinaConsola.class
+bamo\dominio\Configuracion.class
+bamo\presentacion\MedicinaSalida.class
+bamo\dominio\Medicina.class
+bamo\infraestructura\MedicinaRepositorioTXT.class
+bamo\aplicacion\MedicinaSalidaFactory.class
+bamo\infraestructura\MedicinaRepositorio.class
+bamo\infraestructura\MedicinaRepositorioJSON.class
+bamo\presentacion\MedicinaHTML.class
+bamo\aplicacion\MedicinaRepositorioFactory.class

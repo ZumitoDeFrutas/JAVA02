@@ -1,6 +1,8 @@
 C:\progrs\JAVA02\farmacia\src\main\java\bamo\aplicacion\MedicinaRepositorioFactory.java
 C:\progrs\JAVA02\farmacia\src\main\java\bamo\App.java
+C:\progrs\JAVA02\farmacia\src\main\java\bamo\dominio\Configuracion.java
 C:\progrs\JAVA02\farmacia\src\main\java\bamo\dominio\Medicina.java
+C:\progrs\JAVA02\farmacia\src\main\java\bamo\dominio\MedicinaSalidaFactory.java
 C:\progrs\JAVA02\farmacia\src\main\java\bamo\infraestructura\MedicinaRepositorio.java
 C:\progrs\JAVA02\farmacia\src\main\java\bamo\infraestructura\MedicinaRepositorioJSON.java
 C:\progrs\JAVA02\farmacia\src\main\java\bamo\infraestructura\MedicinaRepositorioTXT.java
