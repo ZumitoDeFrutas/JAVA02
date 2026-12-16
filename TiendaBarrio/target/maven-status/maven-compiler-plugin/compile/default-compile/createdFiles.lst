@@ -1,5 +1,12 @@
-bamo/Producto.class
-bamo/Lector.class
-bamo/Validador.class
-bamo/Tienda.class
-bamo/Salida.class
+bamo/dominio/Configuracion.class
+bamo/aplicacion/ConfiguracionFactory.class
+bamo/infraestructura/ProductoRepositorioTXT.class
+bamo/aplicacion/ProductoRepositorioFactory.class
+bamo/dominio/Producto.class
+bamo/presentacion/ProductoHTML.class
+bamo/App.class
+bamo/presentacion/ProductoConsola.class
+bamo/aplicacion/ProductoSalidaFactory.class
+bamo/infraestructura/ProductoRepositorio.class
+bamo/infraestructura/ProductoRepositorioJSON.class
+bamo/presentacion/ProductoSalida.class

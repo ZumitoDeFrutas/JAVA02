@@ -1,1 +1,12 @@
-/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/Tienda.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/App.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/aplicacion/ConfiguracionFactory.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/aplicacion/ProductoRepositorioFactory.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/aplicacion/ProductoSalidaFactory.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/dominio/Configuracion.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/dominio/Producto.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/infraestructura/ProductoRepositorio.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/infraestructura/ProductoRepositorioJSON.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/infraestructura/ProductoRepositorioTXT.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/presentacion/ProductoConsola.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/presentacion/ProductoHTML.java
+/home/byron/progr/JAVA02/TiendaBarrio/src/main/java/bamo/presentacion/ProductoSalida.java
