@@ -1,11 +1,12 @@
 package bamo;
 
 import bamo.dominio.Medicina;
+import bamo.dominio.Configuracion;
 import bamo.infraestructura.MedicinaRepositorio;
 import bamo.presentacion.MedicinaSalida;
-import bamo.aplicacion.MedicinaSalidaFactory;
+import bamo.aplicacion.ConfiguracionFactory;
 import bamo.aplicacion.MedicinaRepositorioFactory;
-import bamo.dominio.Configuracion;
+import bamo.aplicacion.MedicinaSalidaFactory;
 
 import java.util.List;
 
@@ -13,7 +14,7 @@ public class App {
 
    public static void main(String[] args) {
 
-      Configuracion config = Configuracion.get();
+      Configuracion config = ConfiguracionFactory.get();
 
       MedicinaRepositorio repo = MedicinaRepositorioFactory.get(
          config.getTipoArchivo(),
@@ -22,8 +23,8 @@ public class App {
 
       List<Medicina> lista = repo.getAll();
 
-     MedicinaSalidaFactory factory = new MedicinaSalidaFactory(config.getTipoSalida());
-     MedicinaSalida salida = factory.get(config.getTipoSalida());salida.show(lista);
-     salida.show(lista);
+      MedicinaSalidaFactory factory = new MedicinaSalidaFactory();
+      MedicinaSalida salida = factory.get(config.getTipoSalida());
+      salida.show(lista);
    }
 }

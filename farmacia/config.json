@@ -1,0 +1,9 @@
+[
+   {
+      "tipoArchivo": "JSON",
+      "nombreArchivo": "datos.json",
+      "tipoSalida": "Ventana",
+      "nombreArchivoHTML": "lista.html",
+      "nombrePlantillaHTML": "plantillaHTML.txt"
+   }
+]

@@ -1,4 +1,3 @@
-
 package bamo.presentacion;
 
 import bamo.dominio.Medicina;
@@ -12,7 +11,7 @@ public class MedicinaHTML implements MedicinaSalida {
    public void show(List<Medicina> lista) {
 
       try {
-         String tabla = "<table>";
+         String tabla = "<table border='1'>";
 
          for (Medicina medicina : lista) {
             String codigo = medicina.getCodigo();
@@ -36,11 +35,15 @@ public class MedicinaHTML implements MedicinaSalida {
 
          plantilla = plantilla.replace("</ListaMedicinas>", tabla);
 
-         Files.writeString(Path.of("salida.html"), plantilla);
+         Path carpeta = Path.of("resultados");
+         Files.createDirectories(carpeta);
 
-         System.out.println("Archivo HTML generado correctamente: salida.html");
+         Path destino = carpeta.resolve("salida.html");
+         Files.writeString(destino, plantilla);
 
-      } catch(Exception e) {
+         System.out.println("Archivo HTML generado correctamente: " + destino);
+
+      } catch (Exception e) {
          String mensaje = "Error al generar archivos de salida HTML";
          throw new RuntimeException(mensaje, e);
       }
