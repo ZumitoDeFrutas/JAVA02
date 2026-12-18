@@ -1,5 +1,9 @@
 {
   "tipoArchivo": "JSON",
   "nombreArchivo": "datos.json",
+<<<<<<< Updated upstream
   "tipoSalida": "Consola"
+=======
+  "tipoSalida": "CONSOLA"
+>>>>>>> Stashed changes
 }
