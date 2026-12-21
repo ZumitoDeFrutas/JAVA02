@@ -1,0 +1,21 @@
+package bamo.infraestructura;
+
+public class MedicinaRepositorioDB implements MedicinaRepositorio{
+   //Atributos
+   private String DB_Database;
+   private String DB_User;
+   private String DB_Password;
+   //Constructores
+   public MedicinaRepositorioDB() {
+      this.DB_Database = DB_Database;
+      this.DB_User = DB_User;
+      this.DB_Password = DB_Password;
+   }
+   //Métodos
+   @Override
+   public List<Medicina> getAll() {
+      // TO DO: implementar el códgio para la base de datos
+      List<Medicina> lista = new ArrayList<>();|
+      return lista;
+   }
+}

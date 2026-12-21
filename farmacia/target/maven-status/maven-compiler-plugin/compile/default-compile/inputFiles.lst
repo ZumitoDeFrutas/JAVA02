@@ -5,6 +5,7 @@ C:\Progr\JAVA02\farmacia\src\main\java\bamo\App.java
 C:\Progr\JAVA02\farmacia\src\main\java\bamo\dominio\Configuracion.java
 C:\Progr\JAVA02\farmacia\src\main\java\bamo\dominio\Medicina.java
 C:\Progr\JAVA02\farmacia\src\main\java\bamo\infraestructura\MedicinaRepositorio.java
+C:\Progr\JAVA02\farmacia\src\main\java\bamo\infraestructura\MedicinaRepositorioDB.java
 C:\Progr\JAVA02\farmacia\src\main\java\bamo\infraestructura\MedicinaRepositorioJSON.java
 C:\Progr\JAVA02\farmacia\src\main\java\bamo\infraestructura\MedicinaRepositorioTXT.java
 C:\Progr\JAVA02\farmacia\src\main\java\bamo\presentacion\MedicinaConsola.java

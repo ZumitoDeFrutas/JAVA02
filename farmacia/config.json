@@ -1,9 +1,11 @@
-[
-   {
-      "tipoArchivo": "JSON",
-      "nombreArchivo": "datos.json",
-      "tipoSalida": "Ventana",
-      "nombreArchivoHTML": "lista.html",
-      "nombrePlantillaHTML": "plantillaHTML.txt"
-   }
-]
+
+{
+  "tipoEntrada": "TXT",
+  "nombreArchivo": "datos/datosMedicinas.txt",
+  "tipoSalida": "Ventana",
+  "nombreArchivoHTML": "lista.html",
+  "nombrePlantillaHTML": "formatos/plantillaHTML.txt",
+  "DB_database": "farmaciadb",
+  "DB_User": "admin",
+  "DB_Password": "admin"
+}

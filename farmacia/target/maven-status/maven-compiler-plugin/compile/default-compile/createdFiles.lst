@@ -1,3 +1,4 @@
+bamo\infraestructura\MedicinaRepositorioDB.class
 bamo\aplicacion\MedicinaSalidaFactory.class
 bamo\presentacion\MedicinaVentana.class
 bamo\infraestructura\MedicinaRepositorio.class
