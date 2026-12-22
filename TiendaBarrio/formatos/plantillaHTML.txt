@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+   <meta charset="UTF-8">
+   <title>Productos</title>
+</head>
+
+<body>
+   <h2> Lista de Productos </h2>
+   </ListaProductos>
+</body>
+
+</html>

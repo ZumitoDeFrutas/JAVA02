@@ -21,19 +21,25 @@ public class ProductoHTML implements ProductoSalida {
                 .append("</tr>\n");
         }
 
-        String html = "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n"
-            + "<title>Productos</title>\n</head>\n<body>\n<h1>Productos</h1>\n"
-            + "<table border=\"1\">\n"
+        String tabla = "<table border='1'>\n"
             + "<tr><th>COD</th><th>NOMBRE</th><th>CATEGORIA</th><th>MARCA</th>"
             + "<th>CANT</th><th>PRECIO</th><th>VENCE</th></tr>\n"
             + filas
-            + "</table>\n<p>Total de productos: " + lista.size() + "</p>\n</body>\n</html>\n";
+            + "</table>\n<p>Total de productos: " + lista.size() + "</p>";
 
         try {
-            Files.writeString(Path.of("salida.html"), html);
-            System.out.println("Archivo HTML generado correctamente: salida.html");
+            String plantilla = Files.readString(
+                Path.of("formatos/plantillaHTML.txt"));
+            plantilla = plantilla.replace("</ListaProductos>", tabla);
+
+            Path carpeta = Path.of("resultados");
+            Files.createDirectories(carpeta);
+            Path destino = carpeta.resolve("salida.html");
+            Files.writeString(destino, plantilla);
+
+            System.out.println("Archivo HTML generado correctamente: " + destino);
         } catch (Exception e) {
-            throw new RuntimeException("Error al escribir el HTML: ", e);
+            throw new RuntimeException("Error al generar archivos de salida HTML", e);
         }
     }
 

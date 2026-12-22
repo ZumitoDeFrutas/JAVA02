@@ -1,20 +1,48 @@
 package bamo.dominio;
 
-public class Configuracion {
-    //Atributos
-    private String tipoArchivo;
-    private String nombreArchivo;
-    private String tipoSalida;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
+import java.nio.file.Files;
+import java.nio.file.Path;
 
-    //Constructor
-    public Configuracion(String tipoArchivo, String nombreArchivo, String tipoSalida) {
-        this.tipoArchivo = tipoArchivo;
-        this.nombreArchivo = nombreArchivo;
-        this.tipoSalida = tipoSalida;
+public class Configuracion {
+
+    private static final String ARCHIVOCONFIG = "config.json";
+
+    private String tipoEntrada;
+    private String tipoSalida;
+    private String nombreArchivo;
+    private String nombreArchivoHTML;
+    private String nombrePlantillaHTML;
+    private String DB_database;
+    private String DB_User;
+    private String DB_Password;
+
+    public Configuracion() {
+        try {
+            String contenido = Files.readString(Path.of(ARCHIVOCONFIG));
+            JsonObject fila = JsonParser.parseString(contenido).getAsJsonObject();
+
+            this.tipoEntrada = fila.get("tipoEntrada").getAsString();
+            this.nombreArchivo = fila.get("nombreArchivo").getAsString();
+            this.tipoSalida = fila.get("tipoSalida").getAsString();
+            this.nombreArchivoHTML = fila.get("nombreArchivoHTML").getAsString();
+            this.nombrePlantillaHTML = fila.get("nombrePlantillaHTML").getAsString();
+            this.DB_database = fila.get("DB_database").getAsString();
+            this.DB_User = fila.get("DB_User").getAsString();
+            this.DB_Password = fila.get("DB_Password").getAsString();
+        } catch (Exception e) {
+            throw new RuntimeException("Error al leer el archivo de configuracion", e);
+        }
     }
 
-    //Métodos
-    public String getTipoArchivo() { return tipoArchivo; }
-    public String getNombreArchivo() { return nombreArchivo; }
+    public String getTipoEntrada() { return tipoEntrada; }
     public String getTipoSalida() { return tipoSalida; }
+    public String getNombreArchivo() { return nombreArchivo; }
+    public String getNombreArchivoHTML() { return nombreArchivoHTML; }
+    public String getNombrePlantillaHTML() { return nombrePlantillaHTML; }
+    public String getDB_Database() { return DB_database; }
+    public String getDB_User() { return DB_User; }
+    public String getDB_Password() { return DB_Password; }
+    public static Configuracion get() { return new Configuracion(); }
 }

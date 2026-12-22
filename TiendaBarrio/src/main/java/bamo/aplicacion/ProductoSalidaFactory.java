@@ -3,6 +3,7 @@ package bamo.aplicacion;
 import bamo.presentacion.ProductoConsola;
 import bamo.presentacion.ProductoSalida;
 import bamo.presentacion.ProductoHTML;
+import bamo.presentacion.ProductoVentana;
 
 public class ProductoSalidaFactory {
 
@@ -12,6 +13,8 @@ public class ProductoSalidaFactory {
                 return new ProductoConsola();
             case "HTML":
                 return new ProductoHTML();
+            case "VENTANA":
+                return new ProductoVentana("Lista de Productos", 1100, 600);
             default:
                 throw new RuntimeException("El tipo de salida no esta disponible: " + tipo);
         }

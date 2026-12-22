@@ -1,9 +1,10 @@
 {
-  "tipoArchivo": "JSON",
-  "nombreArchivo": "datos.json",
-<<<<<<< Updated upstream
-  "tipoSalida": "Consola"
-=======
-  "tipoSalida": "CONSOLA"
->>>>>>> Stashed changes
+  "tipoEntrada": "TXT",
+  "nombreArchivo": "datos/datosProductos.txt",
+  "tipoSalida": "Ventana",
+  "nombreArchivoHTML": "lista.html",
+  "nombrePlantillaHTML": "formatos/plantillaHTML.txt",
+  "DB_database": "tiendadb",
+  "DB_User": "admin",
+  "DB_Password": "admin"
 }
