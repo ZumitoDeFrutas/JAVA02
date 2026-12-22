@@ -15,7 +15,7 @@ public class App {
       ProductoRepositorio repo = ProductoRepositorioFactory.get(config);
       List<Producto> lista = repo.getAll();
 
-      ProductoSalida salida = new ProductoSalidaFactory().get(config.getTipoSalida());
+      ProductoSalida salida = new ProductoSalidaFactory().get(config.getTipoSalida(), repo);
       salida.show(lista);
    }
 }

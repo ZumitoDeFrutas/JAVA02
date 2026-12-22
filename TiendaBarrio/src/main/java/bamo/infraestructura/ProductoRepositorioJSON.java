@@ -11,15 +11,21 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ProductoRepositorioJSON implements ProductoRepositorio {
-    //Atributos
+    // Atributos
     private String nombreArchivo;
 
-    //Constructor
-    public ProductoRepositorioJSON(String nombreArchivo){
+    // Constructor
+    public ProductoRepositorioJSON(String nombreArchivo) {
         this.nombreArchivo = nombreArchivo;
     }
 
-    //Métodos
+    // Métodos
+    @Override
+    public boolean grabar(Producto producto) {
+        // TODO: falta grabar el producto en el archivo JSON
+        return true;
+    }
+
     @Override
     public List<Producto> getAll() {
         try {
@@ -30,7 +36,7 @@ public class ProductoRepositorioJSON implements ProductoRepositorio {
             for (JsonElement fila : datos) {
                 JsonObject c = fila.getAsJsonObject();
 
-                   JsonElement f = c.get("fecha_vencimiento");
+                JsonElement f = c.get("fecha_vencimiento");
                 String fecha = (f == null || f.isJsonNull()) ? "-" : f.getAsString();
 
                 lista.add(new Producto(

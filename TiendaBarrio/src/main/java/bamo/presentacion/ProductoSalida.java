@@ -4,5 +4,5 @@ import bamo.dominio.Producto;
 import java.util.List;
 
 public interface ProductoSalida{
-    void show(List<Producto> lista);
+    public void show(List<Producto> lista);
 }

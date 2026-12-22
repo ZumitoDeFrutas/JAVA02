@@ -4,5 +4,6 @@ import bamo.dominio.Producto;
 import java.util.List;
 
 public interface ProductoRepositorio{
-    List<Producto> getAll();
+    public List<Producto> getAll();
+    public boolean grabar(Producto producto);
 }
